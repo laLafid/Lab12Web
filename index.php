@@ -18,14 +18,14 @@ if (empty($segments[0])) {
     $mod  = $segments[0];   // auth, artikel, dll
     $page = $segments[1] ?? 'index';  // login, tambah, ubah, index, dll
 }
-
+ 
 $file = "module/{$mod}/{$page}.php";
 
-$public_pages = ['home', 'user'];
+$public_pages = ['home', 'user']; 
 if (!in_array($mod, $public_pages)) {
     // Jika tidak ada session is_login, lempar ke halaman login
     if (!isset($_SESSION['is_login'])) {
-        header('Location: ' . BASE_URL . 'user/login'); // Sesuaikan dengan base url jika perlu
+        header('Location: ' . BASE_URL . 'user/login'); // Sesuaikan jika perlu
         exit();
     }
 }

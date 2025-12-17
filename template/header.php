@@ -43,6 +43,6 @@
                 </div>
             </div>
         </nav>
-    </header>
+    </header> 
 
     <div class="container my-5 flex-grow-1">

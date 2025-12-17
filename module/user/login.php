@@ -9,7 +9,6 @@ require_once __DIR__ . '/../../class/form.php';
 
 $message = "";
 
-// Logika Proses Login
 if ($_POST) {
     $db = new Database();
 
@@ -22,7 +21,6 @@ if ($_POST) {
     } else {
 
         // Query cari user berdasarkan username
-        // Perhatikan: query() di class Database praktikum 10 mengembalikan objek mysqli_result
         $sql = "SELECT * FROM users WHERE username = '{$username}' LIMIT 1";
         $result = $db->query($sql);
         $data = $result->fetch_assoc();
@@ -34,7 +32,7 @@ if ($_POST) {
             $_SESSION['username'] = $data['username'];
             $_SESSION['nama'] = $data['nama'];
 
-            // Redirect ke halaman admin/artikel
+            // Redirect ke halaman utama
             header('Location:' . BASE_URL . '/artikel/home');
             exit;
         } else {
