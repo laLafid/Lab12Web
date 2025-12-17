@@ -106,7 +106,7 @@ Cek juga repo lain nya:
     }
     ```
 
-    - File baru ``profile.php`` untuk tampilan profil user dan juga ganti password 
+    - File baru [profile.php](https://github.com/laLafid/Lab12Web/blob/cff1b93405542d8eeb679a6f7b6f5ef160a65623/module/user/profile.php) untuk tampilan profil user dan juga ganti password 
 
     - Tambahan di ``header.php`` untuk akomodasi ``profile.php`` dan filter user
     ```php
